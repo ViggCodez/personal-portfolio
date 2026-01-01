@@ -1,0 +1,25 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Backend API for personal portfolio",
+  "homepage": "https://github.com/ViggCodez/personal-portfolio#readme",
+  "bugs": {
+    "url": "https://github.com/ViggCodez/personal-portfolio/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ViggCodez/personal-portfolio.git"
+  },
+  "license": "ISC",
+  "author": "Vignesh Baiju",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "fs": "^0.0.1-security"
+  }
+}
